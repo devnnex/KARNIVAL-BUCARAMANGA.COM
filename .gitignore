@@ -1,0 +1,7 @@
+test-artifacts/
+test-results/
+screenshots/
+sound/
+images/*
+!images/logo.png
+assets/images/*.jpg
